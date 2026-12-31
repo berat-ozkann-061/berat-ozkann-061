@@ -1,6 +1,6 @@
 # Merhaba, ben Berat Özkan
 
-Balıkesir Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Web uygulamaları geliştiriyorum.
+Balıkesir Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Web uygulamaları ve çeşitli projeler geliştiriyorum.
 
 ## Projelerim
 
