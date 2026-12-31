@@ -34,26 +34,32 @@ I am drawn to the difficulties people meet in everyday life: processes that take
 
 ## Languages and tools
 
-<img src="images/stack/typescript.svg" height="36" alt="TypeScript">
-<img src="images/stack/javascript.svg" height="36" alt="JavaScript">
-<img src="images/stack/html5.svg" height="36" alt="HTML">
-<img src="images/stack/css.svg" height="36" alt="CSS">
-<img src="images/stack/python.svg" height="36" alt="Python">
+<p>
+  <img src="images/stack/typescript.svg" height="36" alt="TypeScript">
+  <img src="images/stack/javascript.svg" height="36" alt="JavaScript">
+  <img src="images/stack/html5.svg" height="36" alt="HTML">
+  <img src="images/stack/css.svg" height="36" alt="CSS">
+  <img src="images/stack/python.svg" height="36" alt="Python">
+</p>
 
 
-<img src="images/stack/react.svg" height="36" alt="React">
-<img src="images/stack/nextdotjs.svg" height="36" alt="Next.js">
-<img src="images/stack/nodedotjs.svg" height="36" alt="Node.js">
-<img src="images/stack/postgresql.svg" height="36" alt="PostgreSQL">
-<img src="images/stack/drizzle.svg" height="36" alt="Drizzle">
-<img src="images/stack/firebase.svg" height="36" alt="Firebase">
+<p>
+  <img src="images/stack/react.svg" height="36" alt="React">
+  <img src="images/stack/nextdotjs.svg" height="36" alt="Next.js">
+  <img src="images/stack/nodedotjs.svg" height="36" alt="Node.js">
+  <img src="images/stack/postgresql.svg" height="36" alt="PostgreSQL">
+  <img src="images/stack/drizzle.svg" height="36" alt="Drizzle">
+  <img src="images/stack/firebase.svg" height="36" alt="Firebase">
+</p>
 
 
-<img src="images/stack/googlegemini.svg" height="36" alt="Gemini API">
-<img src="images/stack/vitest.svg" height="36" alt="Vitest">
-<img src="images/stack/git.svg" height="36" alt="Git">
-<img src="images/stack/githubactions.svg" height="36" alt="GitHub Actions">
-<img src="images/stack/vercel.svg" height="36" alt="Vercel">
+<p>
+  <img src="images/stack/googlegemini.svg" height="36" alt="Gemini API">
+  <img src="images/stack/vitest.svg" height="36" alt="Vitest">
+  <img src="images/stack/git.svg" height="36" alt="Git">
+  <img src="images/stack/githubactions.svg" height="36" alt="GitHub Actions">
+  <img src="images/stack/vercel.svg" height="36" alt="Vercel">
+</p>
 
 ## Activity
 
