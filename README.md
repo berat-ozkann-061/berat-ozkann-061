@@ -1,25 +1,33 @@
-# Merhaba, ben Berat Özkan
+<img src="images/header.png" width="100%" alt="Berat Özkan. Computer engineering student building web applications.">
 
-Balıkesir Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Web uygulamaları geliştiriyorum.
+I am a computer engineering student at Balıkesir University. My aim is to develop effective and innovative software that is of genuine benefit to people.
 
-## Projelerim
+I am drawn to the difficulties people meet in everyday life: processes that take too long, forms that are hard to complete, and work that is still carried out by hand. I study how such a process works, identify where it fails, and design an application that makes it simpler, faster and more reliable. I give equal care to the engineering behind a product and to the experience of the person using it.
 
-### [BAÜN Game Jam platformu](https://gamejam-platformu.vercel.app)
+The two projects below reflect this approach. Each one addresses a real need at my university.
 
-Bir oyun geliştirme etkinliğini baştan sona yöneten web uygulaması: başvuru, seçim, eğitim kampı, yoklama, takımlar, oyun teslimi, jüri ve sertifika. Giriş ekranındaki demo hesaplarıyla gezilebilir.
+## BAÜN Game Jam
+
+<a href="https://gamejam-platformu.vercel.app"><img src="images/game-jam.webp" width="100%" alt="Pixel art opening scene of the BAÜN Game Jam platform"></a>
+
+A platform that runs a university game jam from the first application to the final certificate. Students apply, join the training camp, get placed in teams and submit their games. Organizers handle selection, attendance, judging and budget in the same place.
+
+The scene above opens the site. It is drawn in code, pixel by pixel.
 
 Next.js, React, TypeScript, PostgreSQL
 
-**[Siteyi aç](https://gamejam-platformu.vercel.app)**
+**[Visit the site](https://gamejam-platformu.vercel.app)** and pick a demo account on the login page to look around.
 
-### [Kaşe: staj denetim platformu](https://staj-denetim.vercel.app)
+## Kaşe
 
-Zorunlu staj kabul formunu 25 maddede denetleyen, hataları teslimden önce gösteren web uygulaması. Öğrenci ve staj komisyonu için ayrı ekranları vardır.
+<a href="https://staj-denetim.vercel.app"><img src="images/kase.png" width="100%" alt="Form checking screen of Kaşe"></a>
+
+An internship form checker for computer engineering students. It tests the mandatory internship form against 25 rules and explains each mistake before the form is handed in. The internship committee reviews applications on its own screen.
 
 JavaScript, Firebase
 
-**[Siteyi aç](https://staj-denetim.vercel.app)** | [Öğrenci demosu](https://staj-denetim.vercel.app/?demo=ogrenci) | [Komisyon demosu](https://staj-denetim.vercel.app/?demo=komisyon)
+**[Visit the site](https://staj-denetim.vercel.app)** or open the demo as a [student](https://staj-denetim.vercel.app/?demo=ogrenci) or a [committee member](https://staj-denetim.vercel.app/?demo=komisyon).
 
----
+<br>
 
-Bu iki projenin kaynak kodları gizlidir. Siteleri yukarıdaki bağlantılardan inceleyebilirsiniz.
+<sub>Both sites are in Turkish. Their source code is private.</sub>
